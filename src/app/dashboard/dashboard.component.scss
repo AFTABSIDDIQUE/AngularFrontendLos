@@ -1,0 +1,25 @@
+.sidenav-container {
+  height: calc(100vh - 64px); // Full height minus toolbar
+}
+.spacer {
+  flex: 1 1 auto;
+}
+
+.greeting {
+  margin-right: 15px;
+  font-weight: 500;
+}
+
+.profile-pic {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.2);
+}

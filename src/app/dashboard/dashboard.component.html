@@ -1,0 +1,34 @@
+<mat-toolbar color="primary">
+  <!-- Hamburger Icon -->
+  <button mat-icon-button (click)="toggleSidebar()">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <span>LOS Application</span>
+  <span class="spacer"></span>
+
+  <span class="greeting">Hello, {{ userName }}</span>
+
+  <!-- Profile Pic with Dropdown -->
+  <img 
+    [src]="profilePicUrl" 
+    class="profile-pic" 
+    alt="Profile" 
+    [matMenuTriggerFor]="menu"
+  />
+
+  <!-- Dropdown Menu -->
+  <mat-menu #menu="matMenu">
+    <button mat-raised-button color="warn" (click)="logout()">
+      <mat-icon>logout</mat-icon>
+      Logout
+    </button>
+  </mat-menu>
+</mat-toolbar>
+
+<!-- Sidebar Component -->
+<app-sidebar [isOpen]="isSidebarOpen"></app-sidebar>
+
+<div class="dashboard-content">
+  <h2>Welcome, {{ userName }} 🎉</h2>
+</div>
